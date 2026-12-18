@@ -96,7 +96,7 @@ mdi_badge.py gen ──> 单个徽章（CLI，按需拉取图标）
 ## 跟进事项
 
 - [ ] 扩展 Lucide / Octicons 图标源（预设条目增加 `source` 字段，`mdi_badge.py` 按源选择 CDN）
-- [ ] GitHub Pages 发布 builder.html（当前仅仓库文件，本地双击可用）
+- [x] GitHub Pages 发布 builder.html：<http://foldright.io/badge-press/builder.html>
 - [ ] 定期（CI 或手动）执行 `build` 校验预设图标名未失效
 - [ ] 可选：`--check` 对生成 URL 做 live 验证（HTTP 200 + `image/svg+xml`）
 - [ ] 评估 builder 页直接暴露 `message` 常用组合预设

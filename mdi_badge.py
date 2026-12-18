@@ -181,7 +181,7 @@ def fetch_url(url, timeout=20, retries=2):
     last_error = None
     for _ in range(retries + 1):
         try:
-            request = urllib.request.Request(url, headers={"User-Agent": "customized-logo-shields-badges"})
+            request = urllib.request.Request(url, headers={"User-Agent": "badge-press"})
             with urllib.request.urlopen(request, timeout=timeout) as resp:
                 return resp.read()
         except urllib.error.HTTPError:
@@ -263,7 +263,7 @@ def render_catalog(groups, svgs, version, generated_at):
         "",
         "> 本文件由 `python3 mdi_badge.py build` 生成，请勿手工编辑。",
         f"> 图标源：Material Design Icons（`@mdi/svg` {version}） · 生成时间：{generated_at}",
-        "> 用法见 [README.md](README.md)，可视化组装见 [builder.html](builder.html)。",
+        "> 用法见 [README.md](README.md)，可视化组装见 [builder.html](http://foldright.io/badge-press/builder.html)。",
         "",
     ]
     for group in groups:

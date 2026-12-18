@@ -2,7 +2,7 @@
 
 ## 被测对象
 
-- **页面**：[`builder.html`](../builder.html) —— MDI 功能图标 × shields.io 静态徽章的可视化 Builder（离线单文件）
+- **页面**：[`builder.html`](http://foldright.io/badge-press/builder.html) —— MDI 功能图标 × shields.io 静态徽章的可视化 Builder（离线单文件）
 - **数据来源**：[`presets.json`](../presets.json)（3 组 33 个预设）与构建时内嵌的 `@mdi/svg` 7.4.47 SVG 数据
 - **核心行为**：选择预设或自定义 label / message / color / icon 等参数 → 实时生成 shields.io 徽章 URL、预览图与 5 种输出格式（URL / Markdown / reStructuredText / AsciiDoc / HTML），并支持一键复制
 

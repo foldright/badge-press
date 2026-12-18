@@ -1,5 +1,7 @@
 # 用 MDI 功能图标生成 shields.io 徽章
 
+在线使用：<http://foldright.io/badge-press/builder.html>
+
 shields.io 的 `logo` 默认只支持 simple-icons（品牌 logo）。本项目用
 Material Design Icons（MDI）的功能图标（文档、演示、安装、测试等），
 以 base64 data URI 内嵌的方式生成 shields.io 静态徽章。
@@ -10,9 +12,10 @@ Material Design Icons（MDI）的功能图标（文档、演示、安装、测�
 
 按功能分组、真实渲染的 33 个常用徽章，复制其中 Markdown 即可使用。
 
-## 2. Builder 页面 [builder.html](builder.html)
+## 2. Builder 页面 [builder.html](http://foldright.io/badge-press/builder.html)
 
-浏览器双击打开（离线可用）：选预设或自定义，实时预览，切换 5 种输出格式
+在线使用：<http://foldright.io/badge-press/builder.html>；
+或浏览器双击打开本地文件（离线可用）：选预设或自定义，实时预览，切换 5 种输出格式
 （URL / Markdown / reStructuredText / AsciiDoc / HTML），一键复制。
 
 ## 3. 命令行 `mdi_badge.py`

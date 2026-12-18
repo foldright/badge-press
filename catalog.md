@@ -2,7 +2,7 @@
 
 > 本文件由 `python3 mdi_badge.py build` 生成，请勿手工编辑。
 > 图标源：Material Design Icons（`@mdi/svg` 7.4.47） · 生成时间：2026-12-18 16:14
-> 用法见 [README.md](README.md)，可视化组装见 [builder.html](builder.html)。
+> 用法见 [README.md](README.md)，可视化组装见 [builder.html](http://foldright.io/badge-press/builder.html)。
 
 ## 文档
 
