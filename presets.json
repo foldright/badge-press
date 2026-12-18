@@ -1,0 +1,52 @@
+{
+  "groups": [
+    {
+      "name": "文档",
+      "presets": [
+        {"name": "文档", "alias": "docs", "icon": "file-document", "color": "blue"},
+        {"name": "教程", "alias": "tutorial", "icon": "book-open-variant", "color": "blue"},
+        {"name": "API 参考", "alias": "api", "icon": "api", "color": "blueviolet"},
+        {"name": "代码示例", "alias": "examples", "icon": "code-tags", "color": "blue"},
+        {"name": "博客", "alias": "blog", "icon": "newspaper-variant", "color": "orange"},
+        {"name": "课程", "alias": "course", "icon": "school", "color": "orange"},
+        {"name": "更新日志", "alias": "changelog", "icon": "history", "color": "yellowgreen"},
+        {"name": "FAQ", "alias": "faq", "icon": "help-circle", "color": "blue"}
+      ]
+    },
+    {
+      "name": "交互 demo",
+      "presets": [
+        {"name": "在线演示", "alias": "demo", "icon": "play-circle", "color": "brightgreen"},
+        {"name": "点击体验", "alias": "try", "icon": "gesture-tap", "color": "brightgreen"},
+        {"name": "鼠标操作", "alias": "cursor", "icon": "cursor-default-click", "color": "blue"},
+        {"name": "实验性", "alias": "preview", "icon": "flask", "color": "orange"},
+        {"name": "在线试用", "alias": "try-now", "icon": "rocket-launch", "color": "orange"},
+        {"name": "视频演示", "alias": "video", "icon": "video", "color": "red"}
+      ]
+    },
+    {
+      "name": "其它功能",
+      "presets": [
+        {"name": "安装", "alias": "install", "icon": "download", "color": "orange"},
+        {"name": "包管理", "alias": "package", "icon": "package-variant", "color": "blue"},
+        {"name": "插件", "alias": "plugin", "icon": "puzzle", "color": "blueviolet"},
+        {"name": "配置", "alias": "config", "icon": "cog", "color": "lightgrey"},
+        {"name": "命令行", "alias": "cli", "icon": "console", "color": "lightgrey"},
+        {"name": "工具", "alias": "tools", "icon": "hammer-wrench", "color": "lightgrey"},
+        {"name": "性能", "alias": "benchmark", "icon": "speedometer", "color": "orange"},
+        {"name": "安全", "alias": "security", "icon": "shield-check", "color": "brightgreen"},
+        {"name": "测试", "alias": "test", "icon": "test-tube", "color": "purple"},
+        {"name": "问题反馈", "alias": "bug", "icon": "bug", "color": "red"},
+        {"name": "数据分析", "alias": "stats", "icon": "chart-line", "color": "blue"},
+        {"name": "数据库", "alias": "database", "icon": "database", "color": "blue"},
+        {"name": "多语言", "alias": "i18n", "icon": "translate", "color": "blue"},
+        {"name": "AI / Agent", "alias": "ai", "icon": "robot", "color": "blueviolet"},
+        {"name": "社区", "alias": "community", "icon": "forum", "color": "blue"},
+        {"name": "贡献", "alias": "contribute", "icon": "source-pull", "color": "brightgreen"},
+        {"name": "许可证", "alias": "license", "icon": "scale-balance", "color": "lightgrey"},
+        {"name": "认证", "alias": "verified", "icon": "check-decagram", "color": "blue"},
+        {"name": "注意事项", "alias": "warning", "icon": "alert", "color": "yellow"}
+      ]
+    }
+  ]
+}
